@@ -1,0 +1,9 @@
+body{
+  background-color: rgb(235, 233, 233);
+}
+
+.container{
+  display: flex;
+  justify-content: center;
+  background-color: aliceblue;
+}
